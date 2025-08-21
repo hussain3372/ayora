@@ -1,0 +1,1 @@
+export { LandingPageStatic } from "./LandingPageStatic";
